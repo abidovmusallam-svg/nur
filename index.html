@@ -1,0 +1,1591 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SahnaNur — Konsert, festival va konferensiyalar platformasi</title>
+  <meta name="description"
+    content="SahnaNur orqali konsert, konferensiya, festival va ustaxonalar dasturini ko'ring, chiqish qiluvchilar bilan tanishing va chiptalarni band qiling.">
+  <meta name="theme-color" content="#0d0f14">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SahnaNur">
+  <meta property="og:locale" content="uz_UZ">
+  <meta property="og:title" content="SahnaNur — Konsert, festival va konferensiyalar platformasi">
+  <meta property="og:description"
+    content="SahnaNur orqali konsert, konferensiya, festival va ustaxonalar dasturini ko'ring, chiqish qiluvchilar bilan tanishing va chiptalarni band qiling.">
+  <meta property="og:url" content="https://USERNAME.github.io/REPO/">
+  <meta property="og:image" content="https://USERNAME.github.io/REPO/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SahnaNur tadbirlarni boshqarish platformasi">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SahnaNur — Konsert, festival va konferensiyalar platformasi">
+  <meta name="twitter:description"
+    content="SahnaNur orqali konsert, konferensiya, festival va ustaxonalar dasturini ko'ring, chiqish qiluvchilar bilan tanishing va chiptalarni band qiling.">
+  <meta name="twitter:image" content="https://USERNAME.github.io/REPO/og-image.png">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="imgs/icon.jpg" type="image/x-icon">
+</head>
+
+<body>
+  <div class="progress"><span id="progressFill"></span></div>
+
+  <div class="bg-effects" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="grid-dots"></div>
+  </div>
+
+  <div id="loader">
+    <div class="curtain left"></div>
+    <div class="curtain right"></div>
+    <div class="loader-box">
+      <div class="ring-wrap">
+        <div class="ring"></div>
+        <i class="fa-solid fa-ticket ring-icon"></i>
+      </div>
+      <div class="loader-brand">SahnaNur</div>
+      <div class="percent"></div>
+      <div class="bar"><span id="barFill"></span></div>
+      <div class="loader-status"><i class="fa-solid fa-spinner fa-spin"></i> Yuklanmoqda...</div>
+    </div>
+    <button class="skip" onclick="finishLoading()">O'tkazib yuborish <i class="fa-solid fa-forward"></i></button>
+  </div>
+
+  <header id="header">
+    <a href="#sec-01" class="logo">
+      <i class="fa-solid fa-ticket"></i>
+      <span>SahnaNur</span>
+    </a>
+
+    <nav id="nav">
+      <a href="#sec-01" onclick="toggleMenu('nav')">Asosiy</a>
+      <a href="#sec-02" onclick="toggleMenu('nav')">Tadbirlar</a>
+      <a href="#sec-03" onclick="toggleMenu('nav')">Jadval</a>
+      <a href="#sec-04" onclick="toggleMenu('nav')">Chiqish qiluvchilar</a>
+      <a href="#sec-05" onclick="toggleMenu('nav')">Chiptalar</a>
+      <a href="#sec-06" onclick="toggleMenu('nav')">Afzalliklar</a>
+      <a href="#sec-07" onclick="toggleMenu('nav')">Jarayon</a>
+      <a href="#sec-08" onclick="toggleMenu('nav')">Fikrlar</a>
+      <a href="#sec-09" onclick="toggleMenu('nav')">Aloqa</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="cart-btn" onclick="toggleMenu('cart')" aria-label="Tanlangan chiptalar">
+        <i class="fa-solid fa-ticket"></i>
+        <span id="cartCount">0</span>
+      </button>
+      <button class="burger" onclick="toggleMenu('nav')" aria-label="Menyu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="sec-01" class="hero">
+      <div class="spotlight"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="pill">01 / Sahna chiroqlari ostida</span>
+          <h1 class="display-title">Jonli <span class="grad-text">sahna</span> va unutilmas <span
+              class="outline-text">kecha</span></h1>
+          <p class="hero-desc">Konsertlar, texnologik konferensiyalar, yozgi festivallar va amaliy ustaxonalar yagona
+            chipta tizimida jamlangan.</p>
+          <div class="hero-btns">
+            <a href="#sec-02" class="btn btn-grad"><i class="fa-solid fa-ticket"></i> Tadbirlarni tanlash</a>
+            <a href="#sec-03" class="btn btn-glass"><i class="fa-solid fa-calendar-days"></i> Dastur jadvali</a>
+          </div>
+          <div class="hero-stats">
+            <div class="h-stat">
+              <strong>48+</strong>
+              <span>Yillik tadbirlar</span>
+            </div>
+            <div class="h-stat">
+              <strong>32 000</strong>
+              <span>Tashrif buyuruvchilar</span>
+            </div>
+            <div class="h-stat">
+              <strong>98%</strong>
+              <span>Sotilgan chiptalar</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-circle">
+            <img src="imgs/hero.jpg" alt="rasm" onerror="this.remove()">
+          </div>
+          <div class="sticker s-1">
+            <i class="fa-solid fa-calendar-days"></i>
+            <div>
+              <small>Yaqin sana</small>
+              <strong>15-Iyun, 18:00</strong>
+            </div>
+          </div>
+          <div class="sticker s-2">
+            <i class="fa-solid fa-users"></i>
+            <div>
+              <small>Qolgan joylar</small>
+              <strong>124 ta chipta</strong>
+            </div>
+          </div>
+          <div class="sticker s-3">
+            <i class="fa-solid fa-ticket"></i>
+            <div>
+              <small>Boshlang'ich narx</small>
+              <strong>150 000 so'm</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-label="Tadbirlar lentasi">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span><i class="fa-solid fa-ticket"></i> Yoz musiqa festivali — 250 000 so'm</span>
+          <span><i class="fa-solid fa-ticket"></i> Texno sammit — 450 000 so'm</span>
+          <span><i class="fa-solid fa-ticket"></i> Jonli konsert kechasi — 320 000 so'm</span>
+          <span><i class="fa-solid fa-ticket"></i> Startap konferensiyasi — 380 000 so'm</span>
+          <span><i class="fa-solid fa-ticket"></i> Rassomlik ustaxonasi — 150 000 so'm</span>
+          <span><i class="fa-solid fa-ticket"></i> Kulinariya ustaxonasi — 180 000 so'm</span>
+          <span><i class="fa-solid fa-ticket"></i> Elektron musiqa kechasi — 280 000 so'm</span>
+          <span><i class="fa-solid fa-ticket"></i> Bahor festivali — 220 000 so'm</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span><i class="fa-solid fa-ticket"></i> Yoz musiqa festivali — 250 000 so'm</span>
+          <span><i class="fa-solid fa-ticket"></i> Texno sammit — 450 000 so'm</span>
+          <span><i class="fa-solid fa-ticket"></i> Jonli konsert kechasi — 320 000 so'm</span>
+          <span><i class="fa-solid fa-ticket"></i> Startap konferensiyasi — 380 000 so'm</span>
+          <span><i class="fa-solid fa-ticket"></i> Rassomlik ustaxonasi — 150 000 so'm</span>
+          <span><i class="fa-solid fa-ticket"></i> Kulinariya ustaxonasi — 180 000 so'm</span>
+          <span><i class="fa-solid fa-ticket"></i> Elektron musiqa kechasi — 280 000 so'm</span>
+          <span><i class="fa-solid fa-ticket"></i> Bahor festivali — 220 000 so'm</span>
+        </div>
+      </div>
+    </div>
+
+    <section id="sec-02" class="section">
+      <div class="container">
+        <div class="sec-head">
+          <span class="pill">02 / Tadbirlar</span>
+          <h2 class="sec-title">Yorqin <span class="grad-text">sahna</span> va <span class="outline-text">tanlov</span>
+          </h2>
+          <p class="sec-desc">Yo'nalish bo'yicha saralang, batafsil ma'lumotni oching va kerakli chiptalarni ro'yxatga
+            qo'shing.</p>
+        </div>
+
+        <div class="filter-bar">
+          <button class="filter-btn" onclick="filterEvent('all')"><i class="fa-solid fa-ticket"></i> Hammasi</button>
+          <button class="filter-btn" onclick="filterEvent('konsert')"><i class="fa-solid fa-music"></i> Konsert</button>
+          <button class="filter-btn" onclick="filterEvent('konferensiya')"><i class="fa-solid fa-microphone-lines"></i>
+            Konferensiya</button>
+          <button class="filter-btn" onclick="filterEvent('festival')"><i class="fa-solid fa-champagne-glasses"></i>
+            Festival</button>
+          <button class="filter-btn" onclick="filterEvent('ustaxona')"><i class="fa-solid fa-screwdriver-wrench"></i>
+            Ustaxona</button>
+        </div>
+
+        <div class="events-grid">
+          <article class="event-card ticket-card" data-type="festival">
+            <div class="card-media">
+              <img src="imgs/tadbir01.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+              <span class="badge"><i class="fa-solid fa-champagne-glasses"></i> Festival</span>
+            </div>
+            <div class="card-body">
+              <h3>Yoz musiqa festivali</h3>
+              <ul class="meta-list">
+                <li><i class="fa-solid fa-calendar-days"></i> 15-Iyun, 2025</li>
+                <li><i class="fa-solid fa-location-dot"></i> Markaziy bog' amfiteatri</li>
+              </ul>
+              <div class="perf-line"></div>
+              <div class="card-price">250 000 so'm</div>
+              <div class="card-actions">
+                <a href="#oyna-1" class="btn btn-glass">Batafsil</a>
+                <button class="btn btn-grad" onclick="addEvent(this)" data-name="Yoz musiqa festivali"
+                  data-price="250000">Chiptaga qo'shish</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card ticket-card" data-type="konferensiya">
+            <div class="card-media">
+              <img src="imgs/tadbir02.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+              <span class="badge"><i class="fa-solid fa-microphone-lines"></i> Konferensiya</span>
+            </div>
+            <div class="card-body">
+              <h3>Texno sammit</h3>
+              <ul class="meta-list">
+                <li><i class="fa-solid fa-calendar-days"></i> 22-Iyun, 2025</li>
+                <li><i class="fa-solid fa-location-dot"></i> Xalqaro kongress markazi</li>
+              </ul>
+              <div class="perf-line"></div>
+              <div class="card-price">450 000 so'm</div>
+              <div class="card-actions">
+                <a href="#oyna-2" class="btn btn-glass">Batafsil</a>
+                <button class="btn btn-grad" onclick="addEvent(this)" data-name="Texno sammit"
+                  data-price="450000">Chiptaga qo'shish</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card ticket-card" data-type="konsert">
+            <div class="card-media">
+              <img src="imgs/tadbir03.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+              <span class="badge"><i class="fa-solid fa-music"></i> Konsert</span>
+            </div>
+            <div class="card-body">
+              <h3>Jonli konsert kechasi</h3>
+              <ul class="meta-list">
+                <li><i class="fa-solid fa-calendar-days"></i> 05-Iyul, 2025</li>
+                <li><i class="fa-solid fa-location-dot"></i> Humo Arena sahnasi</li>
+              </ul>
+              <div class="perf-line"></div>
+              <div class="card-price">320 000 so'm</div>
+              <div class="card-actions">
+                <a href="#oyna-3" class="btn btn-glass">Batafsil</a>
+                <button class="btn btn-grad" onclick="addEvent(this)" data-name="Jonli konsert kechasi"
+                  data-price="320000">Chiptaga qo'shish</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card ticket-card" data-type="konferensiya">
+            <div class="card-media">
+              <img src="imgs/tadbir04.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+              <span class="badge"><i class="fa-solid fa-microphone-lines"></i> Konferensiya</span>
+            </div>
+            <div class="card-body">
+              <h3>Startap konferensiyasi</h3>
+              <ul class="meta-list">
+                <li><i class="fa-solid fa-calendar-days"></i> 18-Iyul, 2025</li>
+                <li><i class="fa-solid fa-location-dot"></i> IT Park zali</li>
+              </ul>
+              <div class="perf-line"></div>
+              <div class="card-price">380 000 so'm</div>
+              <div class="card-actions">
+                <a href="#oyna-4" class="btn btn-glass">Batafsil</a>
+                <button class="btn btn-grad" onclick="addEvent(this)" data-name="Startap konferensiyasi"
+                  data-price="380000">Chiptaga qo'shish</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card ticket-card" data-type="ustaxona">
+            <div class="card-media">
+              <img src="imgs/tadbir05.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+              <span class="badge"><i class="fa-solid fa-screwdriver-wrench"></i> Ustaxona</span>
+            </div>
+            <div class="card-body">
+              <h3>Rassomlik ustaxonasi</h3>
+              <ul class="meta-list">
+                <li><i class="fa-solid fa-calendar-days"></i> 02-Avgust, 2025</li>
+                <li><i class="fa-solid fa-location-dot"></i> San'at galereyasi studiyasi</li>
+              </ul>
+              <div class="perf-line"></div>
+              <div class="card-price">150 000 so'm</div>
+              <div class="card-actions">
+                <a href="#oyna-5" class="btn btn-glass">Batafsil</a>
+                <button class="btn btn-grad" onclick="addEvent(this)" data-name="Rassomlik ustaxonasi"
+                  data-price="150000">Chiptaga qo'shish</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card ticket-card" data-type="ustaxona">
+            <div class="card-media">
+              <img src="imgs/tadbir06.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+              <span class="badge"><i class="fa-solid fa-screwdriver-wrench"></i> Ustaxona</span>
+            </div>
+            <div class="card-body">
+              <h3>Kulinariya ustaxonasi</h3>
+              <ul class="meta-list">
+                <li><i class="fa-solid fa-calendar-days"></i> 14-Avgust, 2025</li>
+                <li><i class="fa-solid fa-location-dot"></i> Gastronomiya markazi</li>
+              </ul>
+              <div class="perf-line"></div>
+              <div class="card-price">180 000 so'm</div>
+              <div class="card-actions">
+                <a href="#oyna-6" class="btn btn-glass">Batafsil</a>
+                <button class="btn btn-grad" onclick="addEvent(this)" data-name="Kulinariya ustaxonasi"
+                  data-price="180000">Chiptaga qo'shish</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card ticket-card" data-type="konsert">
+            <div class="card-media">
+              <img src="imgs/tadbir07.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+              <span class="badge"><i class="fa-solid fa-music"></i> Konsert</span>
+            </div>
+            <div class="card-body">
+              <h3>Elektron musiqa kechasi</h3>
+              <ul class="meta-list">
+                <li><i class="fa-solid fa-calendar-days"></i> 29-Avgust, 2025</li>
+                <li><i class="fa-solid fa-location-dot"></i> Ochiq osmon arenasi</li>
+              </ul>
+              <div class="perf-line"></div>
+              <div class="card-price">280 000 so'm</div>
+              <div class="card-actions">
+                <a href="#oyna-7" class="btn btn-glass">Batafsil</a>
+                <button class="btn btn-grad" onclick="addEvent(this)" data-name="Elektron musiqa kechasi"
+                  data-price="280000">Chiptaga qo'shish</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card ticket-card" data-type="festival">
+            <div class="card-media">
+              <img src="imgs/tadbir08.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+              <span class="badge"><i class="fa-solid fa-champagne-glasses"></i> Festival</span>
+            </div>
+            <div class="card-body">
+              <h3>Bahor festivali</h3>
+              <ul class="meta-list">
+                <li><i class="fa-solid fa-calendar-days"></i> 12-Sentabr, 2025</li>
+                <li><i class="fa-solid fa-location-dot"></i> Yoshlar bog'i maydoni</li>
+              </ul>
+              <div class="perf-line"></div>
+              <div class="card-price">220 000 so'm</div>
+              <div class="card-actions">
+                <a href="#oyna-8" class="btn btn-glass">Batafsil</a>
+                <button class="btn btn-grad" onclick="addEvent(this)" data-name="Bahor festivali"
+                  data-price="220000">Chiptaga qo'shish</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sec-03" class="section">
+      <div class="container">
+        <div class="sec-head">
+          <span class="pill">03 / Dastur jadvali</span>
+          <h2 class="sec-title">Kunlik <span class="grad-text">vaqt</span> va <span class="outline-text">oqim</span>
+          </h2>
+          <p class="sec-desc">Asosiy sahna va zallar bo'yicha tadbir qismlarining aniq boshlanish vaqti.</p>
+        </div>
+
+        <div class="table-wrap glass">
+          <table>
+            <thead>
+              <tr>
+                <th>Vaqt</th>
+                <th>Tadbir qismi</th>
+                <th>Zal</th>
+                <th>Davomiyligi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="num">10:00</td>
+                <td>Ochilish marosimi va mehmonlarni kutib olish</td>
+                <td>Asosiy zal</td>
+                <td class="num">45 daqiqa</td>
+              </tr>
+              <tr>
+                <td class="num">11:00</td>
+                <td>Asosiy chiqish: Raqamli sahna texnologiyalari</td>
+                <td>Katta sahna</td>
+                <td class="num">90 daqiqa</td>
+              </tr>
+              <tr>
+                <td class="num">12:30</td>
+                <td>Tanaffus va tarmoq aloqalari hududi</td>
+                <td>Markaziy foye</td>
+                <td class="num">60 daqiqa</td>
+              </tr>
+              <tr>
+                <td class="num">13:30</td>
+                <td>Panel suhbat: Ommaviy festivallar xavfsizligi</td>
+                <td>B-zal</td>
+                <td class="num">75 daqiqa</td>
+              </tr>
+              <tr>
+                <td class="num">15:00</td>
+                <td>Amaliy ustaxona: Ovoz va yorug'lik rejissurasi</td>
+                <td>C-studiya</td>
+                <td class="num">90 daqiqa</td>
+              </tr>
+              <tr>
+                <td class="num">17:00</td>
+                <td>Startap loyihalar taqdimoti va savol-javob</td>
+                <td>Katta sahna</td>
+                <td class="num">80 daqiqa</td>
+              </tr>
+              <tr>
+                <td class="num">19:00</td>
+                <td>Kechki jonli musiqa va akustik dastur</td>
+                <td>Ochiq amfiteatr</td>
+                <td class="num">110 daqiqa</td>
+              </tr>
+              <tr>
+                <td class="num">21:00</td>
+                <td>Yakuniy DJ set va yorug'lik shousi</td>
+                <td>Ochiq amfiteatr</td>
+                <td class="num">120 daqiqa</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="sec-04" class="section">
+      <div class="container">
+        <div class="sec-head">
+          <span class="pill">04 / Chiqish qiluvchilar</span>
+          <h2 class="sec-title">Sahna <span class="grad-text">ustalari</span> va <span
+              class="outline-text">spikerlar</span></h2>
+          <p class="sec-desc">Tadbir davomida jonli musiqa, ma'ruza va amaliy mashg'ulotlarni olib boruvchi
+            mutaxassislar.</p>
+        </div>
+
+        <section id="sec-04" class="section">
+          <div class="container">
+            <div class="sec-head">
+              <span class="pill">04 / Chiqish qiluvchilar</span>
+              <h2 class="sec-title">Sahna <span class="grad-text">yulduzlari</span> va <span
+                  class="outline-text">ijodkorlar</span></h2>
+              <p class="sec-desc">Platformamizdagi eng yirik konsert, festival va uchrashuvlarda siz kutgan sevimli
+                san'atkorlarning jonli chiqishlari.</p>
+            </div>
+          </div>
+
+          <div class="artists-marquee">
+            <div class="artists-track">
+              <article class="artist-card ticket-card">
+                <div class="artist-media">
+                  <img src="imgs/sanatkor01.jpg" alt="Ozodbek Nazarbekov" loading="lazy" onerror="this.remove()">
+                  <span class="badge"><i class="fa-solid fa-microphone"></i> O'zbekiston Xalq Artisti</span>
+                </div>
+                <div class="artist-body">
+                  <h3>Ozodbek Nazarbekov</h3>
+                  <p class="artist-role"><i class="fa-solid fa-music"></i> Milliy va estrada</p>
+                  <div class="perf-line"></div>
+                  <div class="artist-meta">
+                    <span><i class="fa-solid fa-clock"></i> 19:00</span>
+                    <span class="rating"><i class="fa-solid fa-star"></i> 5.0</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="artist-card ticket-card">
+                <div class="artist-media">
+                  <img src="imgs/sanatkor02.jpg" alt="Munisa Rizayeva" loading="lazy" onerror="this.remove()">
+                  <span class="badge"><i class="fa-solid fa-microphone"></i> Estrada Yulduzi</span>
+                </div>
+                <div class="artist-body">
+                  <h3>Munisa Rizayeva</h3>
+                  <p class="artist-role"><i class="fa-solid fa-wand-magic-sparkles"></i> Zamonaviy pop</p>
+                  <div class="perf-line"></div>
+                  <div class="artist-meta">
+                    <span><i class="fa-solid fa-clock"></i> 20:30</span>
+                    <span class="rating"><i class="fa-solid fa-star"></i> 4.9</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="artist-card ticket-card">
+                <div class="artist-media">
+                  <img src="imgs/sanatkor03.jpg" alt="Hamdam Sobirov" loading="lazy" onerror="this.remove()">
+                  <span class="badge"><i class="fa-solid fa-microphone"></i> Xit-mejker</span>
+                </div>
+                <div class="artist-body">
+                  <h3>Hamdam Sobirov</h3>
+                  <p class="artist-role"><i class="fa-solid fa-guitar"></i> Mualliflik qo'shiqlar</p>
+                  <div class="perf-line"></div>
+                  <div class="artist-meta">
+                    <span><i class="fa-solid fa-clock"></i> 18:00</span>
+                    <span class="rating"><i class="fa-solid fa-star"></i> 4.8</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="artist-card ticket-card">
+                <div class="artist-media">
+                  <img src="imgs/sanatkor04.jpg" alt="Nilufar Usmonova" loading="lazy" onerror="this.remove()">
+                  <span class="badge"><i class="fa-solid fa-microphone"></i> Mahoratli xonanda</span>
+                </div>
+                <div class="artist-body">
+                  <h3>Nilufar Usmonova</h3>
+                  <p class="artist-role"><i class="fa-solid fa-compact-disc"></i> Estrada va folklor</p>
+                  <div class="perf-line"></div>
+                  <div class="artist-meta">
+                    <span><i class="fa-solid fa-clock"></i> 19:45</span>
+                    <span class="rating"><i class="fa-solid fa-star"></i> 4.9</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="artist-card ticket-card">
+                <div class="artist-media">
+                  <img src="imgs/sanatkor05.jpg" alt="Bunyodbek Saidov" loading="lazy" onerror="this.remove()">
+                  <span class="badge"><i class="fa-solid fa-microphone"></i> Jonli ijro ustasi</span>
+                </div>
+                <div class="artist-body">
+                  <h3>Bunyodbek Saidov</h3>
+                  <p class="artist-role"><i class="fa-solid fa-music"></i> Jonli folklor</p>
+                  <div class="perf-line"></div>
+                  <div class="artist-meta">
+                    <span><i class="fa-solid fa-clock"></i> 17:30</span>
+                    <span class="rating"><i class="fa-solid fa-star"></i> 4.9</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="artist-card ticket-card">
+                <div class="artist-media">
+                  <img src="imgs/sanatkor06.jpg" alt="Shahzoda" loading="lazy" onerror="this.remove()">
+                  <span class="badge"><i class="fa-solid fa-microphone"></i> Shou yulduzi</span>
+                </div>
+                <div class="artist-body">
+                  <h3>Shahzoda</h3>
+                  <p class="artist-role"><i class="fa-solid fa-music"></i> Pop-dance</p>
+                  <div class="perf-line"></div>
+                  <div class="artist-meta">
+                    <span><i class="fa-solid fa-clock"></i> 21:00</span>
+                    <span class="rating"><i class="fa-solid fa-star"></i> 4.8</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="artist-card ticket-card">
+                <div class="artist-media">
+                  <img src="imgs/sanatkor07.jpg" alt="Ulug'bek Rahmatullayev" loading="lazy" onerror="this.remove()">
+                  <span class="badge"><i class="fa-solid fa-microphone"></i> Lirik xonanda</span>
+                </div>
+                <div class="artist-body">
+                  <h3>Ulug'bek Rahmatullayev</h3>
+                  <p class="artist-role"><i class="fa-solid fa-heart"></i> Romantik estrada</p>
+                  <div class="perf-line"></div>
+                  <div class="artist-meta">
+                    <span><i class="fa-solid fa-clock"></i> 20:00</span>
+                    <span class="rating"><i class="fa-solid fa-star"></i> 5.0</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="artist-card ticket-card">
+                <div class="artist-media">
+                  <img src="imgs/sanatkor08.jpg" alt="Yulduz Usmonova" loading="lazy" onerror="this.remove()">
+                  <span class="badge"><i class="fa-solid fa-microphone"></i> Primadonna</span>
+                </div>
+                <div class="artist-body">
+                  <h3>Yulduz Usmonova</h3>
+                  <p class="artist-role"><i class="fa-solid fa-fire"></i> Katta jonli konsert</p>
+                  <div class="perf-line"></div>
+                  <div class="artist-meta">
+                    <span><i class="fa-solid fa-clock"></i> 21:30</span>
+                    <span class="rating"><i class="fa-solid fa-star"></i> 5.0</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="artist-card ticket-card" aria-hidden="true">
+                <div class="artist-media">
+                  <img src="imgs/sanatkor01.jpg" alt="Ozodbek Nazarbekov" loading="lazy" onerror="this.remove()">
+                  <span class="badge"><i class="fa-solid fa-microphone"></i> O'zbekiston Xalq Artisti</span>
+                </div>
+                <div class="artist-body">
+                  <h3>Ozodbek Nazarbekov</h3>
+                  <p class="artist-role"><i class="fa-solid fa-music"></i> Milliy va estrada</p>
+                  <div class="perf-line"></div>
+                  <div class="artist-meta">
+                    <span><i class="fa-solid fa-clock"></i> 19:00</span>
+                    <span class="rating"><i class="fa-solid fa-star"></i> 5.0</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="artist-card ticket-card" aria-hidden="true">
+                <div class="artist-media">
+                  <img src="imgs/sanatkor02.jpg" alt="Munisa Rizayeva" loading="lazy" onerror="this.remove()">
+                  <span class="badge"><i class="fa-solid fa-microphone"></i> Estrada Yulduzi</span>
+                </div>
+                <div class="artist-body">
+                  <h3>Munisa Rizayeva</h3>
+                  <p class="artist-role"><i class="fa-solid fa-wand-magic-sparkles"></i> Zamonaviy pop</p>
+                  <div class="perf-line"></div>
+                  <div class="artist-meta">
+                    <span><i class="fa-solid fa-clock"></i> 20:30</span>
+                    <span class="rating"><i class="fa-solid fa-star"></i> 4.9</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="artist-card ticket-card" aria-hidden="true">
+                <div class="artist-media">
+                  <img src="imgs/sanatkor03.jpg" alt="Hamdam Sobirov" loading="lazy" onerror="this.remove()">
+                  <span class="badge"><i class="fa-solid fa-microphone"></i> Xit-mejker</span>
+                </div>
+                <div class="artist-body">
+                  <h3>Hamdam Sobirov</h3>
+                  <p class="artist-role"><i class="fa-solid fa-guitar"></i> Mualliflik qo'shiqlar</p>
+                  <div class="perf-line"></div>
+                  <div class="artist-meta">
+                    <span><i class="fa-solid fa-clock"></i> 18:00</span>
+                    <span class="rating"><i class="fa-solid fa-star"></i> 4.8</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="artist-card ticket-card" aria-hidden="true">
+                <div class="artist-media">
+                  <img src="imgs/sanatkor04.jpg" alt="Nilufar Usmonova" loading="lazy" onerror="this.remove()">
+                  <span class="badge"><i class="fa-solid fa-microphone"></i> Mahoratli xonanda</span>
+                </div>
+                <div class="artist-body">
+                  <h3>Nilufar Usmonova</h3>
+                  <p class="artist-role"><i class="fa-solid fa-compact-disc"></i> Estrada va folklor</p>
+                  <div class="perf-line"></div>
+                  <div class="artist-meta">
+                    <span><i class="fa-solid fa-clock"></i> 19:45</span>
+                    <span class="rating"><i class="fa-solid fa-star"></i> 4.9</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="artist-card ticket-card" aria-hidden="true">
+                <div class="artist-media">
+                  <img src="imgs/sanatkor05.jpg" alt="Bunyodbek Saidov" loading="lazy" onerror="this.remove()">
+                  <span class="badge"><i class="fa-solid fa-microphone"></i> Jonli ijro ustasi</span>
+                </div>
+                <div class="artist-body">
+                  <h3>Bunyodbek Saidov</h3>
+                  <p class="artist-role"><i class="fa-solid fa-music"></i> Jonli folklor</p>
+                  <div class="perf-line"></div>
+                  <div class="artist-meta">
+                    <span><i class="fa-solid fa-clock"></i> 17:30</span>
+                    <span class="rating"><i class="fa-solid fa-star"></i> 4.9</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="artist-card ticket-card" aria-hidden="true">
+                <div class="artist-media">
+                  <img src="imgs/sanatkor06.jpg" alt="Shahzoda" loading="lazy" onerror="this.remove()">
+                  <span class="badge"><i class="fa-solid fa-microphone"></i> Shou yulduzi</span>
+                </div>
+                <div class="artist-body">
+                  <h3>Shahzoda</h3>
+                  <p class="artist-role"><i class="fa-solid fa-music"></i> Pop-dance</p>
+                  <div class="perf-line"></div>
+                  <div class="artist-meta">
+                    <span><i class="fa-solid fa-clock"></i> 21:00</span>
+                    <span class="rating"><i class="fa-solid fa-star"></i> 4.8</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="artist-card ticket-card" aria-hidden="true">
+                <div class="artist-media">
+                  <img src="imgs/sanatkor07.jpg" alt="Ulug'bek Rahmatullayev" loading="lazy" onerror="this.remove()">
+                  <span class="badge"><i class="fa-solid fa-microphone"></i> Lirik xonanda</span>
+                </div>
+                <div class="artist-body">
+                  <h3>Ulug'bek Rahmatullayev</h3>
+                  <p class="artist-role"><i class="fa-solid fa-heart"></i> Romantik estrada</p>
+                  <div class="perf-line"></div>
+                  <div class="artist-meta">
+                    <span><i class="fa-solid fa-clock"></i> 20:00</span>
+                    <span class="rating"><i class="fa-solid fa-star"></i> 5.0</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="artist-card ticket-card" aria-hidden="true">
+                <div class="artist-media">
+                  <img src="imgs/sanatkor08.jpg" alt="Yulduz Usmonova" loading="lazy" onerror="this.remove()">
+                  <span class="badge"><i class="fa-solid fa-microphone"></i> Primadonna</span>
+                </div>
+                <div class="artist-body">
+                  <h3>Yulduz Usmonova</h3>
+                  <p class="artist-role"><i class="fa-solid fa-fire"></i> Katta jonli konsert</p>
+                  <div class="perf-line"></div>
+                  <div class="artist-meta">
+                    <span><i class="fa-solid fa-clock"></i> 21:30</span>
+                    <span class="rating"><i class="fa-solid fa-star"></i> 5.0</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section id="sec-05" class="section">
+      <div class="container">
+        <div class="sec-head">
+          <span class="pill">05 / Chipta turlari</span>
+          <h2 class="sec-title">Chipta <span class="grad-text">toifalari</span> va <span
+              class="outline-text">imkoniyatlar</span></h2>
+          <p class="sec-desc">O'zingizga qulay kirish darajasini solishtiring va tegishli xizmatlar ro'yxatini ko'ring.
+          </p>
+        </div>
+
+        <div class="table-wrap glass">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Imkoniyat</th>
+                <th>Standart</th>
+                <th>VIP</th>
+                <th>Premium</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Barcha ochiq sahnalarga kirish</td>
+                <td><i class="fa-solid fa-check check-yes"></i></td>
+                <td><i class="fa-solid fa-check check-yes"></i></td>
+                <td><i class="fa-solid fa-check check-yes"></i></td>
+              </tr>
+              <tr>
+                <td>Alohida belgilangan o'rindiq</td>
+                <td><i class="fa-solid fa-minus check-no"></i></td>
+                <td><i class="fa-solid fa-check check-yes"></i></td>
+                <td><i class="fa-solid fa-check check-yes"></i></td>
+              </tr>
+              <tr>
+                <td>Ovqat va ichimliklar to'plami</td>
+                <td><i class="fa-solid fa-minus check-no"></i></td>
+                <td><i class="fa-solid fa-check check-yes"></i></td>
+                <td><i class="fa-solid fa-check check-yes"></i></td>
+              </tr>
+              <tr>
+                <td>Sahna oldi maxsus zonasi</td>
+                <td><i class="fa-solid fa-minus check-no"></i></td>
+                <td><i class="fa-solid fa-minus check-no"></i></td>
+                <td><i class="fa-solid fa-check check-yes"></i></td>
+              </tr>
+              <tr>
+                <td>Rasmiy esdalik sovg'a to'plami</td>
+                <td><i class="fa-solid fa-minus check-no"></i></td>
+                <td><i class="fa-solid fa-minus check-no"></i></td>
+                <td><i class="fa-solid fa-check check-yes"></i></td>
+              </tr>
+              <tr class="price-row">
+                <td>Narx (so'm)</td>
+                <td class="num">200 000 so'm</td>
+                <td class="num">420 000 so'm</td>
+                <td class="num">650 000 so'm</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="sec-06" class="section">
+      <div class="container">
+        <div class="sec-head">
+          <span class="pill">06 / Nima uchun biz</span>
+          <h2 class="sec-title">Aniq <span class="grad-text">tizim</span> va <span class="outline-text">ishonch</span>
+          </h2>
+          <p class="sec-desc">Tashkilotchilar va mehmonlar uchun tezkor kirish, shaffof narxlar va uzluksiz
+            qo'llab-quvvatlash.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-a glass">
+            <span class="bento-outline-num">01</span>
+            <h3>Yagona elektron chipta va tezkor nazorat</h3>
+            <p>Har bir chipta alohida raqamli kod bilan himoyalangan. Kirish darvozalarida kutish vaqtini qisqartirish
+              uchun ko'p oqimli tekshiruv tizimi ishlaydi.</p>
+            <div class="chips">
+              <span class="chip"><i class="fa-solid fa-qrcode"></i> QR tekshiruv</span>
+              <span class="chip"><i class="fa-solid fa-bolt"></i> 3 soniyada kirish</span>
+              <span class="chip"><i class="fa-solid fa-shield-halved"></i> Himoyalangan bron</span>
+            </div>
+          </article>
+
+          <article class="bento-card bento-b glass">
+            <div class="bento-ico"><i class="fa-solid fa-qrcode"></i></div>
+            <h3>Raqamli ruxsatnoma</h3>
+            <p>Chipta ma'lumotlari bir zumda shakllanadi va qayta nusxalashdan himoyalanadi.</p>
+          </article>
+
+          <article class="bento-card bento-c glass">
+            <div class="bento-ico"><i class="fa-solid fa-bolt"></i></div>
+            <h3>Tezkor bron</h3>
+            <p>Bir nechta tadbir chiptalarini bitta ro'yxatga jamlab, soniyalar ichida so'rov yuboring.</p>
+          </article>
+
+          <article class="bento-card bento-d glass">
+            <div class="bento-ico"><i class="fa-solid fa-shield-halved"></i></div>
+            <h3>Xavfsiz maydon</h3>
+            <p>Barcha zallar va ochiq maydonlar belgilangan sig'im va nazorat qoidalariga mos.</p>
+          </article>
+
+          <article class="bento-card bento-e glass">
+            <div class="bento-ico"><i class="fa-solid fa-headset"></i></div>
+            <h3>Doimiy aloqa</h3>
+            <p>Tadbir kuni va undan oldin koordinatorlar jamoasi barcha savollarga javob beradi.</p>
+          </article>
+
+          <article class="bento-card bento-f glass">
+            <div class="f-stat">
+              <i class="fa-solid fa-chart-line"></i>
+              <div>
+                <strong>99.4%</strong>
+                <span>Vaqtida boshlangan dasturlar</span>
+              </div>
+            </div>
+            <div class="f-stat">
+              <i class="fa-solid fa-users"></i>
+              <div>
+                <strong>140+</strong>
+                <span>Hamkor spiker va jamoalar</span>
+              </div>
+            </div>
+            <div class="f-stat">
+              <i class="fa-solid fa-ticket"></i>
+              <div>
+                <strong>85 000+</strong>
+                <span>Muvaffaqiyatli bron qilingan chiptalar</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sec-07" class="section">
+      <div class="container">
+        <div class="sec-head">
+          <span class="pill">07 / Jarayon</span>
+          <h2 class="sec-title">G'oyadan <span class="grad-text">katta</span> <span
+              class="outline-text">sahnagacha</span></h2>
+          <p class="sec-desc">Har bir tadbir beshta aniq bosqich asosida rejalashtiriladi va amalga oshiriladi.</p>
+        </div>
+
+        <div class="zigzag">
+          <div class="zig-item left">
+            <div class="zig-card glass">
+              <div class="zig-top">
+                <span class="zig-num">01</span>
+                <i class="fa-solid fa-lightbulb"></i>
+              </div>
+              <h3>G'oya tanlandi</h3>
+              <p>Tadbir yo'nalishi, maqsadli auditoriya va sahna konsepsiyasi aniqlab olinadi.</p>
+            </div>
+          </div>
+
+          <div class="zig-curve to-right" aria-hidden="true"></div>
+
+          <div class="zig-item right">
+            <div class="zig-card glass">
+              <div class="zig-top">
+                <span class="zig-num">02</span>
+                <i class="fa-solid fa-building-columns"></i>
+              </div>
+              <h3>Joy band qilindi</h3>
+              <p>Sig'im, akustika va texnik talablarga mos zal yoki ochiq maydon rasmiylashtiriladi.</p>
+            </div>
+          </div>
+
+          <div class="zig-curve to-left" aria-hidden="true"></div>
+
+          <div class="zig-item left">
+            <div class="zig-card glass">
+              <div class="zig-top">
+                <span class="zig-num">03</span>
+                <i class="fa-solid fa-ticket"></i>
+              </div>
+              <h3>Chiptalar tarqatildi</h3>
+              <p>Chipta toifalari e'lon qilinib, mehmonlar uchun onlayn bron oynasi ochiladi.</p>
+            </div>
+          </div>
+
+          <div class="zig-curve to-right" aria-hidden="true"></div>
+
+          <div class="zig-item right">
+            <div class="zig-card glass">
+              <div class="zig-top">
+                <span class="zig-num">04</span>
+                <i class="fa-solid fa-people-group"></i>
+              </div>
+              <h3>Mehmonlar kutib olindi</h3>
+              <p>Kirish qismida chiptalar tekshirilib, tashrif buyuruvchilar o'z hududlariga yo'naltiriladi.</p>
+            </div>
+          </div>
+
+          <div class="zig-curve to-left" aria-hidden="true"></div>
+
+          <div class="zig-item left">
+            <div class="zig-card glass">
+              <div class="zig-top">
+                <span class="zig-num">05</span>
+                <i class="fa-solid fa-flag-checkered"></i>
+              </div>
+              <h3>Tadbir muvaffaqiyatli o'tdi</h3>
+              <p>Dastur jadvali to'liq bajarilib, ishtirokchilarning fikr-mulohazalari jamlanadi.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sec-08" class="section">
+      <div class="container">
+        <div class="sec-head">
+          <span class="pill">08 / Mijozlar fikri</span>
+          <h2 class="sec-title">Mehmonlar <span class="grad-text">taassuroti</span> va <span
+              class="outline-text">bahosi</span></h2>
+          <p class="sec-desc">Konsert, konferensiya va ustaxonalarda qatnashgan mehmonlarning haqiqiy fikrlari.</p>
+        </div>
+      </div>
+
+      <div class="reviews-marquee">
+        <div class="reviews-track">
+          <article class="review-card glass">
+            <div class="review-head">
+              <span class="avatar-wrap"><img class="avatar" src="imgs/odam01.jpg" alt="rasm" loading="lazy"
+                  onerror="this.remove()"></span>
+              <div>
+                <h3>Dilshod Karimov</h3>
+                <span>Yoz musiqa festivali mehmoni</span>
+              </div>
+            </div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p>Sahna yorug'ligi va ovoz sifati juda baland darajada tashkil etilgan. Kirish qismida ham hech qanday
+              tirbandlik bo'lmadi.</p>
+          </article>
+
+          <article class="review-card glass">
+            <div class="review-head">
+              <span class="avatar-wrap"><img class="avatar" src="imgs/odam02.jpg" alt="rasm" loading="lazy"
+                  onerror="this.remove()"></span>
+              <div>
+                <h3>Madina Rustamova</h3>
+                <span>Texno sammit ishtirokchisi</span>
+              </div>
+            </div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p>Dastur jadvali daqiqama-daqiqa aniq ishladi. Spikerlar bilan savol-javob va tanaffus hududi juda qulay
+              tuzilgan.</p>
+          </article>
+
+          <article class="review-card glass">
+            <div class="review-head">
+              <span class="avatar-wrap"><img class="avatar" src="imgs/odam03.jpg" alt="rasm" loading="lazy"
+                  onerror="this.remove()"></span>
+              <div>
+                <h3>Sardor Abdullayev</h3>
+                <span>Jonli konsert kechasi mehmoni</span>
+              </div>
+            </div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p>Bir nechta chipta turini taqqoslab, o'zimizga mosini tez tanladik. Bron so'rovi yuborilgach darhol
+              bog'lanishdi.</p>
+          </article>
+
+          <article class="review-card glass">
+            <div class="review-head">
+              <span class="avatar-wrap"><img class="avatar" src="imgs/odam04.jpg" alt="rasm" loading="lazy"
+                  onerror="this.remove()"></span>
+              <div>
+                <h3>Nilufar Xolmatova</h3>
+                <span>Rassomlik ustaxonasi qatnashchisi</span>
+              </div>
+            </div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p>Ustaxona muhiti va ustozning tushuntirish uslubi juda yoqdi. Keyingi mashg'ulotlar uchun ham chipta band
+              qildim.</p>
+          </article>
+
+          <article class="review-card glass" aria-hidden="true">
+            <div class="review-head">
+              <span class="avatar-wrap"><img class="avatar" src="imgs/odam01.jpg" alt="rasm" loading="lazy"
+                  onerror="this.remove()"></span>
+              <div>
+                <h3>Dilshod Karimov</h3>
+                <span>Yoz musiqa festivali mehmoni</span>
+              </div>
+            </div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p>Sahna yorug'ligi va ovoz sifati juda baland darajada tashkil etilgan. Kirish qismida ham hech qanday
+              tirbandlik bo'lmadi.</p>
+          </article>
+
+          <article class="review-card glass" aria-hidden="true">
+            <div class="review-head">
+              <span class="avatar-wrap"><img class="avatar" src="imgs/odam02.jpg" alt="rasm" loading="lazy"
+                  onerror="this.remove()"></span>
+              <div>
+                <h3>Madina Rustamova</h3>
+                <span>Texno sammit ishtirokchisi</span>
+              </div>
+            </div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p>Dastur jadvali daqiqama-daqiqa aniq ishladi. Spikerlar bilan savol-javob va tanaffus hududi juda qulay
+              tuzilgan.</p>
+          </article>
+
+          <article class="review-card glass" aria-hidden="true">
+            <div class="review-head">
+              <span class="avatar-wrap"><img class="avatar" src="imgs/odam03.jpg" alt="rasm" loading="lazy"
+                  onerror="this.remove()"></span>
+              <div>
+                <h3>Sardor Abdullayev</h3>
+                <span>Jonli konsert kechasi mehmoni</span>
+              </div>
+            </div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p>Bir nechta chipta turini taqqoslab, o'zimizga mosini tez tanladik. Bron so'rovi yuborilgach darhol
+              bog'lanishdi.</p>
+          </article>
+
+          <article class="review-card glass" aria-hidden="true">
+            <div class="review-head">
+              <span class="avatar-wrap"><img class="avatar" src="imgs/odam04.jpg" alt="rasm" loading="lazy"
+                  onerror="this.remove()"></span>
+              <div>
+                <h3>Nilufar Xolmatova</h3>
+                <span>Rassomlik ustaxonasi qatnashchisi</span>
+              </div>
+            </div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p>Ustaxona muhiti va ustozning tushuntirish uslubi juda yoqdi. Keyingi mashg'ulotlar uchun ham chipta band
+              qildim.</p>
+          </article>
+
+          <article class="review-card glass" aria-hidden="true">
+            <div class="review-head">
+              <span class="avatar-wrap"><img class="avatar" src="imgs/odam01.jpg" alt="rasm" loading="lazy"
+                  onerror="this.remove()"></span>
+              <div>
+                <h3>Dilshod Karimov</h3>
+                <span>Yoz musiqa festivali mehmoni</span>
+              </div>
+            </div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p>Sahna yorug'ligi va ovoz sifati juda baland darajada tashkil etilgan. Kirish qismida ham hech qanday
+              tirbandlik bo'lmadi.</p>
+          </article>
+
+          <article class="review-card glass" aria-hidden="true">
+            <div class="review-head">
+              <span class="avatar-wrap"><img class="avatar" src="imgs/odam02.jpg" alt="rasm" loading="lazy"
+                  onerror="this.remove()"></span>
+              <div>
+                <h3>Madina Rustamova</h3>
+                <span>Texno sammit ishtirokchisi</span>
+              </div>
+            </div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p>Dastur jadvali daqiqama-daqiqa aniq ishladi. Spikerlar bilan savol-javob va tanaffus hududi juda qulay
+              tuzilgan.</p>
+          </article>
+
+          <article class="review-card glass" aria-hidden="true">
+            <div class="review-head">
+              <span class="avatar-wrap"><img class="avatar" src="imgs/odam03.jpg" alt="rasm" loading="lazy"
+                  onerror="this.remove()"></span>
+              <div>
+                <h3>Sardor Abdullayev</h3>
+                <span>Jonli konsert kechasi mehmoni</span>
+              </div>
+            </div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p>Bir nechta chipta turini taqqoslab, o'zimizga mosini tez tanladik. Bron so'rovi yuborilgach darhol
+              bog'lanishdi.</p>
+          </article>
+
+          <article class="review-card glass" aria-hidden="true">
+            <div class="review-head">
+              <span class="avatar-wrap"><img class="avatar" src="imgs/odam04.jpg" alt="rasm" loading="lazy"
+                  onerror="this.remove()"></span>
+              <div>
+                <h3>Nilufar Xolmatova</h3>
+                <span>Rassomlik ustaxonasi qatnashchisi</span>
+              </div>
+            </div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p>Ustaxona muhiti va ustozning tushuntirish uslubi juda yoqdi. Keyingi mashg'ulotlar uchun ham chipta band
+              qildim.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sec-09" class="section last-section">
+      <div class="container">
+        <div class="sec-head">
+          <span class="pill">09 / Aloqa va savollar</span>
+          <h2 class="sec-title">Savollar va <span class="grad-text">hamkorlik</span> <span
+              class="outline-text">arizasi</span></h2>
+          <p class="sec-desc">Ko'p beriladigan savollarga javob toping yoki o'z tadbiringizni tashkil etish uchun so'rov
+            qoldiring.</p>
+        </div>
+
+        <div class="contact-faq-grid">
+          <div class="contact-cards">
+            <div class="c-card glass">
+              <div class="c-ico"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <h3>Telefon raqam</h3>
+                <p class="num">+998 71 200 45 90</p>
+              </div>
+            </div>
+
+            <div class="c-card glass">
+              <div class="c-ico"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <h3>Elektron pochta</h3>
+                <p>info@sahnanur.uz</p>
+              </div>
+            </div>
+
+            <div class="c-card glass">
+              <div class="c-ico"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <h3>Asosiy manzil</h3>
+                <p>Toshkent shahri, Amir Temur shoh ko'chasi, 108-uy</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=Toshkent+Amir+Temur+108" target="_blank"
+                  rel="noopener" class="map-link">Xaritada ochish <i class="fa-solid fa-location-dot"></i></a>
+              </div>
+            </div>
+
+            <div class="c-card glass">
+              <div class="c-ico"><i class="fa-solid fa-clock"></i></div>
+              <div>
+                <h3>Ish vaqti</h3>
+                <p class="num">Dushanba — Yakshanba, 09:00 — 22:00</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-list">
+            <details name="faq" open>
+              <summary><span>Chiptalarni qanday band qilish mumkin?</span><i class="fa-solid fa-chevron-down"></i>
+              </summary>
+              <p>Kerakli tadbir kartasidagi "Chiptaga qo'shish" tugmasini bosing, yuqori o'ng burchakdagi chipta
+                panelini oching va "Bron qilish" tugmasi orqali so'rovni tasdiqlang.</p>
+            </details>
+
+            <details name="faq">
+              <summary><span>Bir nechta tadbir uchun bitta bron yuborsa bo'ladimi?</span><i
+                  class="fa-solid fa-chevron-down"></i></summary>
+              <p>Ha, istalgan miqdordagi konsert, konferensiya, festival yoki ustaxona chiptalarini ro'yxatga qo'shib,
+                umumiy summani ko'rgan holda bitta so'rov yuborishingiz mumkin.</p>
+            </details>
+
+            <details name="faq">
+              <summary><span>Tadbir boshlanishidan necha daqiqa oldin kelish kerak?</span><i
+                  class="fa-solid fa-chevron-down"></i></summary>
+              <p>Kirish nazorati va o'z joyingizni xotirjam egallash uchun tadbir boshlanishidan kamida 30 daqiqa oldin
+                kelishingiz tavsiya etiladi.</p>
+            </details>
+
+            <details name="faq">
+              <summary><span>VIP va Premium chiptalar nimasi bilan farq qiladi?</span><i
+                  class="fa-solid fa-chevron-down"></i></summary>
+              <p>VIP toifada alohida belgilangan o'rindiq va ovqat-ichimlik to'plami mavjud. Premium toifada esa
+                qo'shimcha ravishda sahna oldi maxsus zonasi va esdalik sovg'a beriladi.</p>
+            </details>
+
+            <details name="faq">
+              <summary><span>O'z tadbirimizni platforma orqali tashkil qila olamizmi?</span><i
+                  class="fa-solid fa-chevron-down"></i></summary>
+              <p>Albatta. Pastdagi "Tadbir tashkil qilish arizasi" formasini to'ldiring, jamoamiz tadbir turi va sanasi
+                bo'yicha siz bilan bog'lanadi.</p>
+            </details>
+          </div>
+        </div>
+
+        <form class="org-form glass"
+          onsubmit="showMessage('Arizangiz yuborildi', 'success'); this.reset(); return false;">
+          <h3>Tadbir tashkil qilish arizasi</h3>
+          <div class="form-grid">
+            <div class="field">
+              <label for="orgName">Ismingiz</label>
+              <input id="orgName" type="text" placeholder="Ism va familiyangiz" required>
+            </div>
+            <div class="field">
+              <label for="orgPhone">Telefon raqam</label>
+              <input id="orgPhone" type="tel" placeholder="+998 90 123 45 67" required>
+            </div>
+            <div class="field">
+              <label for="orgEmail">Elektron pochta</label>
+              <input id="orgEmail" type="email" placeholder="nom@misol.uz" required>
+            </div>
+            <div class="field">
+              <label for="orgType">Tadbir turi</label>
+              <select id="orgType" required>
+                <option value="">Yo'nalishni tanlang</option>
+                <option value="konsert">Konsert</option>
+                <option value="konferensiya">Konferensiya</option>
+                <option value="festival">Festival</option>
+                <option value="ustaxona">Ustaxona</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="orgDate">Tadbir sanasi</label>
+              <input id="orgDate" type="date" required>
+            </div>
+            <div class="field field-check">
+              <label class="check-label">
+                <input type="checkbox" required>
+                <span>Shaxsiy ma'lumotlarni qayta ishlash va bog'lanish shartlariga roziman</span>
+              </label>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-grad"><i class="fa-solid fa-bolt"></i> Arizani yuborish</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="oyna-1" class="modal">
+    <div class="modal-box glass">
+      <a href="#" class="modal-close" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></a>
+      <div class="modal-media">
+        <img src="imgs/tadbir01.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+      </div>
+      <div class="modal-info">
+        <span class="badge"><i class="fa-solid fa-champagne-glasses"></i> Festival</span>
+        <h3>Yoz musiqa festivali</h3>
+        <div class="modal-price">250 000 so'm</div>
+        <ul class="meta-list">
+          <li><i class="fa-solid fa-calendar-days"></i> Sana: 15-Iyun, 2025</li>
+          <li><i class="fa-solid fa-clock"></i> Vaqt: 18:00 — 23:00</li>
+          <li><i class="fa-solid fa-location-dot"></i> Joy: Markaziy bog' amfiteatri</li>
+          <li><i class="fa-solid fa-users"></i> Sig'im: 1 500 o'rin</li>
+        </ul>
+        <p>Ochiq osmon ostida jonli guruhlar, akustik chiqishlar va zamonaviy sahna yorug'ligi uyg'unlashgan yozgi
+          musiqa bayrami.</p>
+        <button class="btn btn-grad" onclick="addEvent(this)" data-name="Yoz musiqa festivali" data-price="250000"><i
+            class="fa-solid fa-ticket"></i> Chiptalarga qo'shish</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="oyna-2" class="modal">
+    <div class="modal-box glass">
+      <a href="#" class="modal-close" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></a>
+      <div class="modal-media">
+        <img src="imgs/tadbir02.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+      </div>
+      <div class="modal-info">
+        <span class="badge"><i class="fa-solid fa-microphone-lines"></i> Konferensiya</span>
+        <h3>Texno sammit</h3>
+        <div class="modal-price">450 000 so'm</div>
+        <ul class="meta-list">
+          <li><i class="fa-solid fa-calendar-days"></i> Sana: 22-Iyun, 2025</li>
+          <li><i class="fa-solid fa-clock"></i> Vaqt: 10:00 — 18:00</li>
+          <li><i class="fa-solid fa-location-dot"></i> Joy: Xalqaro kongress markazi</li>
+          <li><i class="fa-solid fa-users"></i> Sig'im: 800 o'rin</li>
+        </ul>
+        <p>Sun'iy intellekt, bulutli infratuzilma va raqamli mahsulotlar bo'yicha yetakchi mutaxassislarning amaliy
+          ma'ruzalari.</p>
+        <button class="btn btn-grad" onclick="addEvent(this)" data-name="Texno sammit" data-price="450000"><i
+            class="fa-solid fa-ticket"></i> Chiptalarga qo'shish</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="oyna-3" class="modal">
+    <div class="modal-box glass">
+      <a href="#" class="modal-close" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></a>
+      <div class="modal-media">
+        <img src="imgs/tadbir03.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+      </div>
+      <div class="modal-info">
+        <span class="badge"><i class="fa-solid fa-music"></i> Konsert</span>
+        <h3>Jonli konsert kechasi</h3>
+        <div class="modal-price">320 000 so'm</div>
+        <ul class="meta-list">
+          <li><i class="fa-solid fa-calendar-days"></i> Sana: 05-Iyul, 2025</li>
+          <li><i class="fa-solid fa-clock"></i> Vaqt: 19:30 — 22:30</li>
+          <li><i class="fa-solid fa-location-dot"></i> Joy: Humo Arena sahnasi</li>
+          <li><i class="fa-solid fa-users"></i> Sig'im: 2 200 o'rin</li>
+        </ul>
+        <p>Simfonik va zamonaviy cholg'u ansambllari ishtirokidagi yirik jonli ovozli konsert dasturi.</p>
+        <button class="btn btn-grad" onclick="addEvent(this)" data-name="Jonli konsert kechasi" data-price="320000"><i
+            class="fa-solid fa-ticket"></i> Chiptalarga qo'shish</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="oyna-4" class="modal">
+    <div class="modal-box glass">
+      <a href="#" class="modal-close" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></a>
+      <div class="modal-media">
+        <img src="imgs/tadbir04.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+      </div>
+      <div class="modal-info">
+        <span class="badge"><i class="fa-solid fa-microphone-lines"></i> Konferensiya</span>
+        <h3>Startap konferensiyasi</h3>
+        <div class="modal-price">380 000 so'm</div>
+        <ul class="meta-list">
+          <li><i class="fa-solid fa-calendar-days"></i> Sana: 18-Iyul, 2025</li>
+          <li><i class="fa-solid fa-clock"></i> Vaqt: 10:30 — 17:30</li>
+          <li><i class="fa-solid fa-location-dot"></i> Joy: IT Park zali</li>
+          <li><i class="fa-solid fa-users"></i> Sig'im: 600 o'rin</li>
+        </ul>
+        <p>Yangi texnologik jamoalar taqdimoti, investorlar bilan uchrashuvlar va bozorga chiqish strategiyalari.</p>
+        <button class="btn btn-grad" onclick="addEvent(this)" data-name="Startap konferensiyasi" data-price="380000"><i
+            class="fa-solid fa-ticket"></i> Chiptalarga qo'shish</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="oyna-5" class="modal">
+    <div class="modal-box glass">
+      <a href="#" class="modal-close" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></a>
+      <div class="modal-media">
+        <img src="imgs/tadbir05.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+      </div>
+      <div class="modal-info">
+        <span class="badge"><i class="fa-solid fa-screwdriver-wrench"></i> Ustaxona</span>
+        <h3>Rassomlik ustaxonasi</h3>
+        <div class="modal-price">150 000 so'm</div>
+        <ul class="meta-list">
+          <li><i class="fa-solid fa-calendar-days"></i> Sana: 02-Avgust, 2025</li>
+          <li><i class="fa-solid fa-clock"></i> Vaqt: 14:00 — 17:00</li>
+          <li><i class="fa-solid fa-location-dot"></i> Joy: San'at galereyasi studiyasi</li>
+          <li><i class="fa-solid fa-users"></i> Sig'im: 40 o'rin</li>
+        </ul>
+        <p>Akril va moybo'yoq texnikasida kompozitsiya qurish hamda ranglar uyg'unligi bo'yicha amaliy mashg'ulot.</p>
+        <button class="btn btn-grad" onclick="addEvent(this)" data-name="Rassomlik ustaxonasi" data-price="150000"><i
+            class="fa-solid fa-ticket"></i> Chiptalarga qo'shish</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="oyna-6" class="modal">
+    <div class="modal-box glass">
+      <a href="#" class="modal-close" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></a>
+      <div class="modal-media">
+        <img src="imgs/tadbir06.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+      </div>
+      <div class="modal-info">
+        <span class="badge"><i class="fa-solid fa-screwdriver-wrench"></i> Ustaxona</span>
+        <h3>Kulinariya ustaxonasi</h3>
+        <div class="modal-price">180 000 so'm</div>
+        <ul class="meta-list">
+          <li><i class="fa-solid fa-calendar-days"></i> Sana: 14-Avgust, 2025</li>
+          <li><i class="fa-solid fa-clock"></i> Vaqt: 15:00 — 18:30</li>
+          <li><i class="fa-solid fa-location-dot"></i> Joy: Gastronomiya markazi</li>
+          <li><i class="fa-solid fa-users"></i> Sig'im: 32 o'rin</li>
+        </ul>
+        <p>Mualliflik taomlarini tayyorlash, ziravorlar balansi va zamonaviy dasturxon bezagi bo'yicha jonli dars.</p>
+        <button class="btn btn-grad" onclick="addEvent(this)" data-name="Kulinariya ustaxonasi" data-price="180000"><i
+            class="fa-solid fa-ticket"></i> Chiptalarga qo'shish</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="oyna-7" class="modal">
+    <div class="modal-box glass">
+      <a href="#" class="modal-close" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></a>
+      <div class="modal-media">
+        <img src="imgs/tadbir07.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+      </div>
+      <div class="modal-info">
+        <span class="badge"><i class="fa-solid fa-music"></i> Konsert</span>
+        <h3>Elektron musiqa kechasi</h3>
+        <div class="modal-price">280 000 so'm</div>
+        <ul class="meta-list">
+          <li><i class="fa-solid fa-calendar-days"></i> Sana: 29-Avgust, 2025</li>
+          <li><i class="fa-solid fa-clock"></i> Vaqt: 20:00 — 00:00</li>
+          <li><i class="fa-solid fa-location-dot"></i> Joy: Ochiq osmon arenasi</li>
+          <li><i class="fa-solid fa-users"></i> Sig'im: 1 200 o'rin</li>
+        </ul>
+        <p>Sintezator ritmlari, lazer yorug'lik loyihalari va dinamik DJ setlardan iborat tungi musiqiy dastur.</p>
+        <button class="btn btn-grad" onclick="addEvent(this)" data-name="Elektron musiqa kechasi" data-price="280000"><i
+            class="fa-solid fa-ticket"></i> Chiptalarga qo'shish</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="oyna-8" class="modal">
+    <div class="modal-box glass">
+      <a href="#" class="modal-close" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></a>
+      <div class="modal-media">
+        <img src="imgs/tadbir08.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+      </div>
+      <div class="modal-info">
+        <span class="badge"><i class="fa-solid fa-champagne-glasses"></i> Festival</span>
+        <h3>Bahor festivali</h3>
+        <div class="modal-price">220 000 so'm</div>
+        <ul class="meta-list">
+          <li><i class="fa-solid fa-calendar-days"></i> Sana: 12-Sentabr, 2025</li>
+          <li><i class="fa-solid fa-clock"></i> Vaqt: 12:00 — 21:00</li>
+          <li><i class="fa-solid fa-location-dot"></i> Joy: Yoshlar bog'i maydoni</li>
+          <li><i class="fa-solid fa-users"></i> Sig'im: 1 800 o'rin</li>
+        </ul>
+        <p>Hunarmandlar ko'rgazmasi, ochiq sahna chiqishlari va oilaviy dam olish zonalarini birlashtirgan shahar
+          festivali.</p>
+        <button class="btn btn-grad" onclick="addEvent(this)" data-name="Bahor festivali" data-price="220000"><i
+            class="fa-solid fa-ticket"></i> Chiptalarga qo'shish</button>
+      </div>
+    </div>
+  </div>
+
+  <aside id="cart" class="cart-panel glass" aria-label="Tanlangan chiptalar">
+    <div class="cart-head">
+      <h3>Tanlangan chiptalar</h3>
+      <button class="close-btn" onclick="toggleMenu('cart')" aria-label="Yopish"><i
+          class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="cart-body">
+      <div class="cart-summary">
+        <span>Jami:</span>
+        <strong id="cartTotal">0 so'm</strong>
+      </div>
+      <p class="cart-note">Tanlangan barcha chiptalar bo'yicha bron so'rovi koordinatorlarimizga yuboriladi va
+        tasdiqlash uchun siz bilan bog'lanamiz.</p>
+    </div>
+    <div class="cart-foot">
+      <button class="btn btn-grad btn-full" onclick="bookTickets()"><i class="fa-solid fa-ticket"></i> Bron
+        qilish</button>
+    </div>
+  </aside>
+  <div id="overlay" onclick="toggleMenu('cart')"></div>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="#sec-01" class="logo">
+          <i class="fa-solid fa-ticket"></i>
+          <span>SahnaNur</span>
+        </a>
+        <p>Konsertlar, konferensiyalar, festivallar va ustaxonalar uchun zamonaviy dastur va chipta boshqaruvi
+          platformasi.</p>
+        <div class="socials">
+          <a href="#sec-09" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#sec-09" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+          <a href="#sec-09" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#sec-09" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigatsiya</h4>
+        <ul class="footer-links">
+          <li><a href="#sec-01">Asosiy sahifa</a></li>
+          <li><a href="#sec-02">Tadbirlar katalogi</a></li>
+          <li><a href="#sec-03">Dastur jadvali</a></li>
+          <li><a href="#sec-04">Chiqish qiluvchilar</a></li>
+          <li><a href="#sec-05">Chipta turlari</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Yordam</h4>
+        <ul class="footer-links">
+          <li><a href="#sec-06">Nima uchun biz</a></li>
+          <li><a href="#sec-07">Tashkil etish jarayoni</a></li>
+          <li><a href="#sec-08">Mijozlar fikri</a></li>
+          <li><a href="#sec-09">Ko'p beriladigan savollar</a></li>
+          <li><a href="#sec-09">Tadbir arizasi</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Aloqa</h4>
+        <ul class="footer-links">
+          <li><i class="fa-solid fa-phone"></i> +998 71 200 45 90</li>
+          <li><i class="fa-solid fa-envelope"></i> info@sahnanur.uz</li>
+          <li><i class="fa-solid fa-location-dot"></i> Toshkent, Amir Temur 108</li>
+          <li><i class="fa-solid fa-clock"></i> Har kuni 09:00 — 22:00</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>2025 SahnaNur. Barcha huquqlar himoyalangan.</p>
+    </div>
+  </footer>
+
+  <div id="notes"></div>
+  <script src="main.js"></script>
+</body>
+
+</html>
